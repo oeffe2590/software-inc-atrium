@@ -1,0 +1,101 @@
+Furniture
+{
+    Name "RealRackAulaSecurityDesk"
+    Base "Surveillance Desk"
+    Thumbnail "security-desk.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "security-desk.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaMonitor1"
+            File "monitor-display.obj"
+            Position [ -0.3550; 1.2450; -0.0900 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaFinish"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaMonitor2"
+            File "monitor-display.obj"
+            Position [ 0.3550; 1.2450; -0.0900 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaFinish"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaMonitor3"
+            File "monitor-display.obj"
+            Position [ -0.3550; 0.8970; -0.0900 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaFinish"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaMonitor4"
+            File "monitor-display.obj"
+            Position [ 0.3550; 0.8970; -0.0900 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaFinish"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Sicherheitsleitstand"
+        ButtonDescription "Arbeitsplatz für einen Wachmitarbeiter und bis zu vier Kameras."
+        Cost 4900
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Sicherheit"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Beschläge"
+        ColorTertiaryDefault "9EA39F"
+        AltStyles [
+            [ "272C31"; "B88B56"; "E7C994" ]
+            [ "ECE9DF"; "677985"; "363D47" ]
+            [ "1D3844"; "77B9B8"; "D6EFEB" ]
+            [ "3D4D42"; "AD9D7A"; "EEE5D2" ]
+        ]
+        ValidOutdoors False
+        OnXEdge True
+        OnYEdge True
+        Height1 0
+        Height2 1.49
+        BuildBoundary [ [ -0.9980; -0.9980 ] [ 0.9980; -0.9980 ] [ 0.9980; 0.9980 ] [ -0.9980; 0.9980 ] ]
+        NavBoundary [ [ -0.998; -0.520 ] [ 0.998; -0.520 ] [ 0.998; 0.320 ] [ -0.998; 0.320 ] ]
+        MeshBoundary [ ]
+        Type "SurveillanceDesk"
+    }
+    BoxCollider {
+        center [ 0.0000; 0.7450; 0.0000 ]
+        size [ 1.9960; 1.5200; 1.9960 ]
+    }
+    InteractionPoints [
+        { Name "Use"; Position [ 0; 0; 0.64 ]; Rotation [ 0; 180; 0 ]; Animation "SitStill"; MainAction True; MinimumNeeded 1 }
+        { Name "Repair"; Position [ 0; 0; 0.67 ]; Rotation [ 0; 180; 0 ]; Animation "Repair"; MainAction False; MinimumNeeded 1 }
+    ]
+    SurveillanceDesk {
+        Furn self
+        Monitors [ "AulaMonitor1"; "AulaMonitor2"; "AulaMonitor3"; "AulaMonitor4" ]
+    }
+}

@@ -1,0 +1,77 @@
+Furniture
+{
+    Name "RealRackAulaStairQuarter"
+    Base "Right Quarter Turn Stairs"
+    Thumbnail "stair-quarter.png"
+    Transforms [
+        { Name "AulaStairWaypoint0"; Position [ 0.5700000000000001; 0; 1 ]; Rotation [ 0; 0; 0 ]; Scale [ 1; 1; 1 ] }
+        { Name "AulaStairWaypoint1"; Position [ 0.5700000000000001; 1; 0 ]; Rotation [ 0; 0; 0 ]; Scale [ 1; 1; 1 ] }
+        { Name "AulaStairWaypoint2"; Position [ 0.36; 1; -0.5700000000000001 ]; Rotation [ 0; 0; 0 ]; Scale [ 1; 1; 1 ] }
+        { Name "AulaStairWaypoint3"; Position [ -0.75; 2; -0.5700000000000001 ]; Rotation [ 0; 0; 0 ]; Scale [ 1; 1; 1 ] }
+        { Name "AulaStairWaypoint4"; Position [ -1; 2; -0.5700000000000001 ]; Rotation [ 0; 0; 0 ]; Scale [ 1; 1; 1 ] }
+        { Name "AulaStairOpening"; Position [ 0.11; 2; -0.11 ]; Rotation [ 0; 90; 0 ]; Scale [ 1.6; 1; 1.6 ] }
+        { Name "AulaStairBoxLower"; Position [ 0.57; 0; 0.5 ]; Rotation [ 0; 0; 0 ]; Scale [ 1; 1; 1 ] }
+        { Name "AulaStairBoxLanding"; Position [ 0.57; 0; -0.5 ]; Rotation [ 0; 0; 0 ]; Scale [ 1; 1; 1 ] }
+        { Name "AulaStairBoxUpper"; Position [ -0.43; 0; -0.57 ]; Rotation [ 0; 0; 0 ]; Scale [ 1; 1; 1 ] }
+    ]
+    Models [
+        {
+            ComponentName "Body"
+            File "stair-quarter.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteOakLight"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Vierteltreppe rechts"
+        ButtonDescription "Klassische Ecktreppe. Für einen Raum in der Innenecke die Kerntreppe wählen."
+        Cost 1380
+        Category [ "Construction"; "Atrium" ]
+        FunctionCategory "Atrium Treppen"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Tragwerk"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Stufen"
+        ColorSecondaryDefault "B18153"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Stufenkanten"
+        ColorTertiaryDefault "FDF0C5"
+        AltStyles [
+            [ "272C31"; "764A36"; "FFE2AB" ]
+            [ "ECE9DF"; "CCAE82"; "E7F5FF" ]
+            [ "1D3844"; "986A49"; "ABFFF7" ]
+            [ "3D4D42"; "B6986B"; "FFF2CB" ]
+        ]
+        OffsetPoints [ AulaStairWaypoint0; AulaStairWaypoint1; AulaStairWaypoint2; AulaStairWaypoint3; AulaStairWaypoint4 ]
+        CustomHoleTransform "AulaStairOpening"
+        OnXEdge True
+        OnYEdge True
+        GenerateBoundaryOnStart False
+        BuildBoundary [ [ 0.9990; -0.9990 ] [ 0.9990; 0.9990 ] [ 0.1400; 0.9990 ] [ 0.1400; -0.1400 ] [ -0.9990; -0.1400 ] [ -0.9990; -0.9990 ] ]
+        MeshBoundary [ [ 0.9990; -0.9990 ] [ 0.9990; 0.9990 ] [ 0.1400; 0.9990 ] [ 0.1400; -0.1400 ] [ -0.9990; -0.1400 ] [ -0.9990; -0.9990 ] ]
+        NavBoundary [ [ 0.9000; -0.9000 ] [ 0.9000; 0.7000 ] [ 0.1800; 0.7000 ] [ 0.1800; -0.1800 ] [ -0.7000; -0.1800 ] [ -0.7000; -0.9000 ] ]
+    }
+    BoxCollider { RemoveComponent True }
+    BoxCollider { RemoveComponent True }
+    BoxCollider { RemoveComponent True }
+    BoxCollider {
+        TransformParent "AulaStairBoxLower"
+        center [ 0; 0.5; 0 ]
+        size [ 0.8560; 1; 0.9960 ]
+    }
+    BoxCollider {
+        TransformParent "AulaStairBoxLanding"
+        center [ 0; 0.5; 0 ]
+        size [ 0.8560; 1; 0.9960 ]
+    }
+    BoxCollider {
+        TransformParent "AulaStairBoxUpper"
+        center [ 0; 1.0; 0 ]
+        size [ 1.1360; 2; 0.8560 ]
+    }
+}

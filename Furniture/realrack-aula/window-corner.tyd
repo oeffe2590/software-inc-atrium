@@ -1,0 +1,62 @@
+RoomSegment
+{
+    Name "RealRackAulaWindowCorner"
+    Base "Large window"
+    Thumbnail "window-corner.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "window-corner.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteel"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "Glazing"
+            File "window-corner-glass.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "Glass"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    RoomSegment {
+        LocalizedName "Atrium - Eckfenster ohne Pfosten"
+        ButtonDescription "Beide Schenkel mit diesem Eckfenster bis zur gleichen 90°-Ecke ziehen. Nur horizontale Profile."
+        Cost 425
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Bodenprofil"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "272C31"; "B88B56" ]
+            [ "ECE9DF"; "677985" ]
+            [ "1D3844"; "77B9B8" ]
+            [ "3D4D42"; "AD9D7A" ]
+        ]
+        Type "Window"
+        WallWidth 1
+        Height1 0
+        Height2 2
+        LightAddition 0.935
+        OnlyInterior False
+        IsTransparent True
+        IsConnector False
+        DynamicWidth True
+        MaxDynamicWidth -1
+        MergeNeighbors True
+        ScalableObjectsEdgeToEdge [ "Body"; "Glazing" ]
+    }
+    BoxCollider {
+        center [ 0.0000; 1.0000; 0.0000 ]
+        size [ 1.0000; 2.0000; 0.2600 ]
+    }
+}

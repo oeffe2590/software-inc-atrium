@@ -1,0 +1,71 @@
+Furniture
+{
+    Name "RealRackAulaStepLed"
+    Thumbnail "step-led.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "step-led.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteLight"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Treppenlicht bodennah"
+        ButtonDescription "Platzierbare Leuchte mit Spielbeleuchtung."
+        Cost 225
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Licht"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Lichtleiste"
+        ColorSecondaryDefault "FDF0C5"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "272C31"; "FFE2AB" ]
+            [ "ECE9DF"; "E7F5FF" ]
+            [ "1D3844"; "ABFFF7" ]
+            [ "3D4D42"; "FFF2CB" ]
+        ]
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 1
+        OnXEdge False
+        YOffset 0.1800
+        Height1 0.1180
+        Height2 0.22699999999999998
+        BuildBoundary [ [ -0.498; 0.080 ] [ 0.498; 0.080 ] [ 0.498; 0.178 ] [ -0.498; 0.178 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+        Wattage 24
+        Lighting 0.75
+    }
+    BoxCollider {
+        center [ 0.0000; 0.1800; 0.1293 ]
+        size [ 0.2900; 0.1240; 0.0985 ]
+    }
+    Transforms [
+        { Name "Emitter"; Position [ 0; 0.19; 0.2 ]; Rotation [ 90; 0; 0 ] }
+    ]
+    PipLight {
+        TransformParent "Emitter"
+        type Spot
+        angle 100
+        range 2.2
+        intensity 0.33
+        color FFF1D8FF
+    }
+    LampScript {
+        Lights [ Emitter ]
+        EnableShadows False
+    }
+}

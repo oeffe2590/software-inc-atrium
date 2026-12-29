@@ -1,0 +1,47 @@
+Furniture
+{
+    Name "RealRackAulaStairStraight"
+    Base "Stairs"
+    Thumbnail "stair-straight.png"
+    Transforms [
+        { Name "AulaStairWaypoint0"; Position [ 0; 0; 1.7 ]; Rotation [ 0; 0; 0 ]; Scale [ 1; 1; 1 ] }
+        { Name "AulaStairWaypoint1"; Position [ 0; 2; -1.7 ]; Rotation [ 0; 0; 0 ]; Scale [ 1; 1; 1 ] }
+        { Name "AulaStairOpening"; Position [ 0; 2; -0.02 ]; Rotation [ 0; 0; 0 ]; Scale [ 0.8; 1; 2.88 ] }
+    ]
+    Models [
+        {
+            ComponentName "Body"
+            File "stair-straight.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteOakLight"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Gerade Treppe Eiche"
+        ButtonDescription "Begehbare Treppe mit Etagenanbindung und passender Deckenöffnung."
+        Cost 970
+        Category [ "Construction"; "Atrium" ]
+        FunctionCategory "Atrium Treppen"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Tragwerk"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Stufen"
+        ColorSecondaryDefault "B18153"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Stufenkanten"
+        ColorTertiaryDefault "FDF0C5"
+        AltStyles [
+            [ "272C31"; "764A36"; "FFE2AB" ]
+            [ "ECE9DF"; "CCAE82"; "E7F5FF" ]
+            [ "1D3844"; "986A49"; "ABFFF7" ]
+            [ "3D4D42"; "B6986B"; "FFF2CB" ]
+        ]
+        OffsetPoints [ AulaStairWaypoint0; AulaStairWaypoint1 ]
+        CustomHoleTransform "AulaStairOpening"
+    }
+}

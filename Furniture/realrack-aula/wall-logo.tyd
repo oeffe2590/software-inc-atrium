@@ -1,0 +1,73 @@
+Furniture
+{
+    Name "RealRackAulaWallLogo"
+    Thumbnail "wall-logo.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "wall-logo.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteLightBlack"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Wandlogo Leuchtzeichen"
+        ButtonDescription "Dreiteiliges, beleuchtetes Emblem für die Empfangswand."
+        Cost 550
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Kunst"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Lichtleiste"
+        ColorSecondaryDefault "FDF0C5"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Details"
+        ColorTertiaryDefault "191E22"
+        AltStyles [
+            [ "272C31"; "FFE2AB"; "42362D" ]
+            [ "ECE9DF"; "E7F5FF"; "38404A" ]
+            [ "1D3844"; "ABFFF7"; "112937" ]
+            [ "3D4D42"; "FFF2CB"; "262D27" ]
+        ]
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 2
+        OnXEdge True
+        YOffset 1.3400
+        Height1 0.9300
+        Height2 1.76
+        BuildBoundary [ [ -0.998; 0.093 ] [ 0.998; 0.093 ] [ 0.998; 0.249 ] [ -0.998; 0.249 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+        Lighting 0.18
+        Wattage 10
+    }
+    BoxCollider {
+        center [ 0.0000; 1.3400; 0.1710 ]
+        size [ 2.0300; 0.8200; 0.1559 ]
+    }
+    Transforms [
+        { Name "Emitter"; Position [ 0; 1.58; 0.25 ]; Rotation [ 90; 0; 0 ] }
+    ]
+    PipLight {
+        TransformParent "Emitter"
+        type Spot
+        angle 100
+        range 2.2
+        intensity 0.24
+        color FFF1D8FF
+    }
+    LampScript {
+        Lights [ Emitter ]
+        EnableShadows False
+    }
+}

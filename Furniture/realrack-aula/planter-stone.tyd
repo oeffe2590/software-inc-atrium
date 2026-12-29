@@ -1,0 +1,50 @@
+Furniture
+{
+    Name "RealRackAulaPlanterStone"
+    Thumbnail "planter-stone.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "planter-stone.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintIvorySteel"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Pflanzkübel Mineralstein"
+        ButtonDescription "Runder Pflanzkübel mit einer dichtblättrigen Pflanze."
+        Cost 365
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Pflanzen"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Gefäß"
+        ColorPrimaryDefault "E2DAC6"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Fuß"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "D5C7B5"; "B88B56" ]
+            [ "CEDADE"; "677985" ]
+            [ "C4DBDC"; "77B9B8" ]
+            [ "E6DABD"; "AD9D7A" ]
+        ]
+        Environment 1.025
+        ValidOutdoors False
+        OnXEdge False
+        OnYEdge False
+        Height1 0
+        Height2 1.19
+        BuildBoundary [ [ -0.4980; -0.4980 ] [ 0.4980; -0.4980 ] [ 0.4980; 0.4980 ] [ -0.4980; 0.4980 ] ]
+        NavBoundary [ [ -0.3750; -0.3750 ] [ 0.4267; -0.3750 ] [ 0.4267; 0.3750 ] [ -0.3750; 0.3750 ] ]
+        MeshBoundary [ ]
+    }
+    BoxCollider {
+        center [ 0.0258; 0.5283; 0.0000 ]
+        size [ 0.8017; 1.0865; 0.7500 ]
+    }
+}

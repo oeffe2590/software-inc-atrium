@@ -1,0 +1,113 @@
+RoomSegment
+{
+    Name "RealRackAulaSecuritySpeedGate"
+    Base "Double glass door"
+    Thumbnail "security-speed-gate.png"
+    Transforms [
+        { Name "AulaSpeedGatePivot1"; Position [ -0.7; 0; 0 ]; Rotation [ 0; 90; 0 ]; Scale [ 1; 1; 1 ] }
+        { Name "AulaSpeedGatePivot2"; Position [ 0.7; 0; 0 ]; Rotation [ 0; 90; 0 ]; Scale [ 1; 1; 1 ] }
+    ]
+    Models [
+        {
+            ComponentName "Body"
+            File "security-speed-gate.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "SpeedGateGlass1"
+            File "security-speed-gate-wing-1.obj"
+            TransformParent "AulaSpeedGatePivot1"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "Glass"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "SpeedGateRails1"
+            File "security-speed-gate-rail-1.obj"
+            TransformParent "AulaSpeedGatePivot1"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "SpeedGateGlass2"
+            File "security-speed-gate-wing-2.obj"
+            TransformParent "AulaSpeedGatePivot2"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "Glass"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "SpeedGateRails2"
+            File "security-speed-gate-rail-2.obj"
+            TransformParent "AulaSpeedGatePivot2"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    RoomSegment {
+        LocalizedName "Atrium - Sicherheitsschleuse Schnelllauftor"
+        ButtonDescription "Durchgang mit seitlich öffnenden Glasflügeln und Kartenleser. Verwendet die Raum- und Türregeln des Spiels."
+        Cost 1550
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Beschläge"
+        ColorTertiaryDefault "9EA39F"
+        AltStyles [
+            [ "272C31"; "B88B56"; "E7C994" ]
+            [ "ECE9DF"; "677985"; "363D47" ]
+            [ "1D3844"; "77B9B8"; "D6EFEB" ]
+            [ "3D4D42"; "AD9D7A"; "EEE5D2" ]
+        ]
+        Type "Door"
+        WallWidth 2
+        Height1 0
+        Height2 2
+        IsConnector True
+        DynamicWidth False
+        OnlyInterior True
+    }
+    BoxCollider {
+        center [ 0.0000; 1.0000; 0.0000 ]
+        size [ 2.0000; 2.0000; 0.3600 ]
+    }
+    DoorScript {
+        TransformParent "AulaSpeedGatePivot1"
+        Speed 2.8
+        Owner self
+        IsSegment True
+        Scale True
+        waitTime 0.6
+    }
+    DoorScript {
+        TransformParent "AulaSpeedGatePivot2"
+        Speed 2.8
+        Owner self
+        IsSegment True
+        Scale True
+        waitTime 0.6
+    }
+}

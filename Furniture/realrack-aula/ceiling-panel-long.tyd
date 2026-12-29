@@ -1,0 +1,82 @@
+Furniture
+{
+    Name "RealRackAulaCeilingPanelLong"
+    Thumbnail "ceiling-panel-long.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "ceiling-panel-long.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteLight"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaCeilingSuspension"
+            File "ceiling-panel-long-suspension.obj"
+            Position [ 0.0000; 1.9780; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 0.0220; 1.0000 ]
+            Material "RealRackAulaFinish"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Deckenpanel 3 m"
+        ButtonDescription "Deckenleuchte mit Seilabhängung bis zur Decke des Luftraums."
+        Cost 405
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Licht"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Lichtleiste"
+        ColorSecondaryDefault "FDF0C5"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "272C31"; "FFE2AB" ]
+            [ "ECE9DF"; "E7F5FF" ]
+            [ "1D3844"; "ABFFF7" ]
+            [ "3D4D42"; "FFF2CB" ]
+        ]
+        WallFurn False
+        CeilingFixture True
+        AtriumFixture True
+        BlocksFloor False
+        ValidOutdoors False
+        OnXEdge False
+        OnYEdge False
+        Height1 1.8840
+        Height2 2
+        BuildBoundary [ [ -1.498; -0.160 ] [ 1.498; -0.160 ] [ 1.498; 0.160 ] [ -1.498; 0.160 ] ]
+        NavBoundary [ ]
+        MeshBoundary [ ]
+        Wattage 29
+        Lighting 1.02
+        AtriumObject "AulaCeilingSuspension"
+        ReverseAtriumScale False
+    }
+    BoxCollider {
+        center [ 0.0000; 1.9467; 0.0000 ]
+        size [ 3.0300; 0.1255; 0.3200 ]
+    }
+    Transforms [
+        { Name "Emitter"; Position [ 0; 1.78; 0 ]; Rotation [ 90; 0; 0 ] }
+    ]
+    PipLight {
+        TransformParent "Emitter"
+        type Spot
+        angle 100
+        range 6
+        intensity 0.8
+        color FFF1D8FF
+    }
+    LampScript {
+        Lights [ Emitter ]
+        EnableShadows False
+    }
+}

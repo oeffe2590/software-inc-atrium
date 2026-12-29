@@ -1,0 +1,57 @@
+Furniture
+{
+    Name "RealRackAulaWallArtOak"
+    Thumbnail "wall-art-oak.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "wall-art-oak.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteOakLight"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Wandkunst Dünen"
+        ButtonDescription "Gerahmtes Relief für Galerien und das Foyer."
+        Cost 295
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Kunst"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Holz"
+        ColorSecondaryDefault "B18153"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Lichtleiste"
+        ColorTertiaryDefault "FDF0C5"
+        AltStyles [
+            [ "272C31"; "764A36"; "FFE2AB" ]
+            [ "ECE9DF"; "CCAE82"; "E7F5FF" ]
+            [ "1D3844"; "986A49"; "ABFFF7" ]
+            [ "3D4D42"; "B6986B"; "FFF2CB" ]
+        ]
+        Environment 1.025
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 2
+        OnXEdge True
+        YOffset 1.3500
+        Height1 0.9050
+        Height2 1.79
+        BuildBoundary [ [ -0.998; 0.083 ] [ 0.998; 0.083 ] [ 0.998; 0.193 ] [ -0.998; 0.193 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+    }
+    BoxCollider {
+        center [ 0.0000; 1.3500; 0.1380 ]
+        size [ 1.6700; 0.8900; 0.1100 ]
+    }
+}

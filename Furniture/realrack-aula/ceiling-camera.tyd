@@ -1,0 +1,61 @@
+Furniture
+{
+    Name "RealRackAulaCeilingCamera"
+    Base "Security camera"
+    Thumbnail "ceiling-camera.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "ceiling-camera.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelLight"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Dome-Deckenkamera"
+        ButtonDescription "Kamera für die echte Gebäudeüberwachung."
+        Cost 650
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Sicherheit"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Lichtleiste"
+        ColorTertiaryDefault "FDF0C5"
+        AltStyles [
+            [ "272C31"; "B88B56"; "FFE2AB" ]
+            [ "ECE9DF"; "677985"; "E7F5FF" ]
+            [ "1D3844"; "77B9B8"; "ABFFF7" ]
+            [ "3D4D42"; "AD9D7A"; "FFF2CB" ]
+        ]
+        WallFurn False
+        CeilingFixture True
+        AtriumFixture True
+        BlocksFloor False
+        ValidOutdoors False
+        OnXEdge False
+        OnYEdge False
+        Height1 1.7930
+        Height2 2
+        BuildBoundary [ [ -0.498; -0.182 ] [ 0.498; -0.182 ] [ 0.498; 0.182 ] [ -0.498; 0.182 ] ]
+        NavBoundary [ ]
+        MeshBoundary [ ]
+        Type "CCTV"
+    }
+    BoxCollider {
+        center [ 0.0000; 1.9035; 0.0000 ]
+        size [ 0.3640; 0.2210; 0.3640 ]
+    }
+    InteractionPoints [
+        { Name "Repair"; Position [ 0; 0; 0.35 ]; Rotation [ 0; 180; 0 ];
+          Animation "Repair"; SubAnimation 2; MinimumNeeded 1 }
+    ]
+}

@@ -1,0 +1,43 @@
+RoomSegment
+{
+    Name "RealRackAulaAtriumGlassWall"
+    Base "Large window"
+    Thumbnail "atrium-glass-wall.png"
+    Models [
+        {
+            ComponentName "Glazing"
+            File "atrium-glass-wall-glass.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "Glass"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    RoomSegment {
+        LocalizedName "Atrium - Vollglaswand Atrium"
+        ButtonDescription "Ohne Profile. Für eine Glasecke beide Wände bis zum selben Eckpunkt mit Vollglaswand Atrium verglasen."
+        Cost 475
+        ColorPrimaryEnabled False
+        ColorSecondaryEnabled False
+        ColorTertiaryEnabled False
+        AltStyles [ ]
+        Type "Window"
+        WallWidth 1
+        Height1 0
+        Height2 2
+        LightAddition 1.000
+        OnlyInterior False
+        IsTransparent True
+        IsConnector False
+        DynamicWidth True
+        MaxDynamicWidth -1
+        MergeNeighbors True
+        ScalableObjectsEdgeToEdge [ "Glazing" ]
+    }
+    BoxCollider {
+        center [ 0.0000; 1.0000; 0.0000 ]
+        size [ 1.0000; 2.0000; 0.2400 ]
+    }
+}

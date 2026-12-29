@@ -1,0 +1,39 @@
+Furniture
+{
+    Name "RealRackAulaElevator2Shaft"
+    Base "Big Elevator Shaft"
+    Thumbnail "elevator-2-shaft.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "elevator-2-shaft.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteel"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Aufzugsschacht Breit"
+        ButtonDescription "Geschlossenes Zwischenstück für den Aufzug Breit."
+        Cost 870
+        Category [ "Construction"; "Atrium" ]
+        FunctionCategory "Atrium Schächte"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "272C31"; "B88B56" ]
+            [ "ECE9DF"; "677985" ]
+            [ "1D3844"; "77B9B8" ]
+            [ "3D4D42"; "AD9D7A" ]
+        ]
+        ElevatorDisplay [ ]
+    }
+}

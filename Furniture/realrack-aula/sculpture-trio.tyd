@@ -1,0 +1,52 @@
+Furniture
+{
+    Name "RealRackAulaSculptureTrio"
+    Thumbnail "sculpture-trio.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "sculpture-trio.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintOakIvorySteel"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Skulptur Trio"
+        ButtonDescription "Drei abgerundete Stelen auf einem Steinsockel."
+        Cost 720
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Kunst"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Holz"
+        ColorPrimaryDefault "B18153"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Fläche"
+        ColorSecondaryDefault "E2DAC6"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Profile"
+        ColorTertiaryDefault "6E797C"
+        AltStyles [
+            [ "764A36"; "D5C7B5"; "B88B56" ]
+            [ "CCAE82"; "CEDADE"; "677985" ]
+            [ "986A49"; "C4DBDC"; "77B9B8" ]
+            [ "B6986B"; "E6DABD"; "AD9D7A" ]
+        ]
+        Environment 1.025
+        ValidOutdoors False
+        OnXEdge False
+        OnYEdge False
+        Height1 0
+        Height2 1.49
+        BuildBoundary [ [ -0.4980; -0.4980 ] [ 0.4980; -0.4980 ] [ 0.4980; 0.4980 ] [ -0.4980; 0.4980 ] ]
+        NavBoundary [ [ -0.3500; -0.3450 ] [ 0.3500; -0.3450 ] [ 0.3500; 0.3450 ] [ -0.3500; 0.3450 ] ]
+        MeshBoundary [ ]
+    }
+    BoxCollider {
+        center [ 0.0000; 0.7430; 0.0000 ]
+        size [ 0.7000; 1.5040; 0.6900 ]
+    }
+}

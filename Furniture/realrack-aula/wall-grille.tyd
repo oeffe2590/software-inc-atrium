@@ -1,0 +1,66 @@
+Furniture
+{
+    Name "RealRackAulaWallGrille"
+    Base "Ventilation"
+    Thumbnail "wall-grille.png"
+    Transforms [
+        { Name "AulaClimatePort"; Position [ 0; 1.64; 0.17 ]; Rotation [ 0; 0; 0 ]; Scale [ 1; 1; 1 ] }
+    ]
+    Models [
+        {
+            ComponentName "Body"
+            File "wall-grille.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteel"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Lüftungsauslass Wand"
+        ButtonDescription "Auslass für das Temperaturnetz des Gebäudes. Benötigt eine passende Zentrale."
+        Cost 240
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Klima"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "272C31"; "B88B56" ]
+            [ "ECE9DF"; "677985" ]
+            [ "1D3844"; "77B9B8" ]
+            [ "3D4D42"; "AD9D7A" ]
+        ]
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 1
+        OnXEdge False
+        YOffset 1.6400
+        Height1 1.5050
+        Height2 1.78
+        BuildBoundary [ [ -0.498; 0.098 ] [ 0.498; 0.098 ] [ 0.498; 0.188 ] [ -0.498; 0.188 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+        TemperatureController False
+        TemperatureOutput True
+        TempControlType "Cooling"
+        TempAccessPoint "AulaClimatePort"
+        HeatCoolArea 105
+        Wattage 0
+        EqualizeTemperature False
+        PokesThroughWall False
+    }
+    BoxCollider {
+        center [ 0.0000; 1.6400; 0.1425 ]
+        size [ 0.9500; 0.2700; 0.0900 ]
+    }
+}

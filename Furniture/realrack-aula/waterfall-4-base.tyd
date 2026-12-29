@@ -1,0 +1,70 @@
+Furniture
+{
+    Name "RealRackAulaWaterfall4Base"
+    Thumbnail "waterfall-4-base.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "waterfall-4-base.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaWaterSheet"
+            File "cascade-4.obj"
+            Position [ 0.0000; 1.0000; 0.2630 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaCascade4"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Wasserwand Becken 4 m"
+        ButtonDescription "Unteres Becken mit Umwälzpumpe. Mittelstücke und Auslass darüber an derselben Wand setzen."
+        Cost 3360
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Wasserwände"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Beschläge"
+        ColorTertiaryDefault "9EA39F"
+        AltStyles [
+            [ "272C31"; "B88B56"; "E7C994" ]
+            [ "ECE9DF"; "677985"; "363D47" ]
+            [ "1D3844"; "77B9B8"; "D6EFEB" ]
+            [ "3D4D42"; "AD9D7A"; "EEE5D2" ]
+        ]
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor True
+        CustomHeight False
+        WallWidth 4
+        OnXEdge True
+        YOffset 1.0000
+        Height1 0.0000
+        Height2 2
+        BuildBoundary [ [ -1.998; 0.127 ] [ 1.998; 0.127 ] [ 1.998; 0.998 ] [ -1.998; 0.998 ] ]
+        NavBoundary [ [ -1.998; 0.127 ] [ 1.998; 0.127 ] [ 1.998; 0.998 ] [ -1.998; 0.998 ] ]
+        MeshBoundary [ ]
+        AtriumValid True
+        Water 4
+        Wattage 144
+        Environment 1.06
+    }
+    BoxCollider {
+        center [ 0.0000; 1.0000; 0.5630 ]
+        size [ 4.0000; 2.0000; 0.8740 ]
+    }
+}

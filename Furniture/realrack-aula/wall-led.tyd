@@ -1,0 +1,71 @@
+Furniture
+{
+    Name "RealRackAulaWallLed"
+    Thumbnail "wall-led.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "wall-led.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteLight"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Vertikale Wandleuchte"
+        ButtonDescription "Platzierbare Leuchte mit Spielbeleuchtung."
+        Cost 225
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Licht"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Lichtleiste"
+        ColorSecondaryDefault "FDF0C5"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "272C31"; "FFE2AB" ]
+            [ "ECE9DF"; "E7F5FF" ]
+            [ "1D3844"; "ABFFF7" ]
+            [ "3D4D42"; "FFF2CB" ]
+        ]
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 1
+        OnXEdge False
+        YOffset 1.2300
+        Height1 0.6600
+        Height2 1.7850000000000001
+        BuildBoundary [ [ -0.498; 0.073 ] [ 0.498; 0.073 ] [ 0.498; 0.193 ] [ -0.498; 0.193 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+        Wattage 24
+        Lighting 0.75
+    }
+    BoxCollider {
+        center [ 0.0000; 1.2300; 0.1330 ]
+        size [ 0.1500; 1.1400; 0.1200 ]
+    }
+    Transforms [
+        { Name "Emitter"; Position [ 0; 1.37; 0.21 ]; Rotation [ 90; 0; 0 ] }
+    ]
+    PipLight {
+        TransformParent "Emitter"
+        type Spot
+        angle 100
+        range 4
+        intensity 0.48
+        color FFF1D8FF
+    }
+    LampScript {
+        Lights [ Emitter ]
+        EnableShadows False
+    }
+}

@@ -1,0 +1,54 @@
+Furniture
+{
+    Name "RealRackAulaHandrail"
+    Thumbnail "handrail.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "handrail.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintOakSteel"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Wandhandlauf Eiche"
+        ButtonDescription "Bündiger 2-m-Handlauf für Flure und Treppenpodeste."
+        Cost 180
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Galerie"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Holz"
+        ColorPrimaryDefault "B18153"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "764A36"; "B88B56" ]
+            [ "CCAE82"; "677985" ]
+            [ "986A49"; "77B9B8" ]
+            [ "B6986B"; "AD9D7A" ]
+        ]
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 2
+        OnXEdge True
+        YOffset 0.9197
+        Height1 0.8530
+        Height2 1
+        BuildBoundary [ [ -0.998; 0.085 ] [ 0.998; 0.085 ] [ 0.998; 0.277 ] [ -0.998; 0.277 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+    }
+    BoxCollider {
+        center [ 0.0000; 0.9197; 0.1808 ]
+        size [ 2.0300; 0.1335; 0.1915 ]
+    }
+}

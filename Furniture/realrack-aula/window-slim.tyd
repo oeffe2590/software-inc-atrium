@@ -1,0 +1,59 @@
+RoomSegment
+{
+    Name "RealRackAulaWindowSlim"
+    Base "Large window"
+    Thumbnail "window-slim.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "window-slim.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteIvory"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "Glazing"
+            File "window-slim-glass.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "Glass"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    RoomSegment {
+        LocalizedName "Atrium - Schmales Fenster 1 m"
+        ButtonDescription "Festes, verglastes Wandsegment für die Aula."
+        Cost 425
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Fläche"
+        ColorSecondaryDefault "E2DAC6"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "272C31"; "D5C7B5" ]
+            [ "ECE9DF"; "CEDADE" ]
+            [ "1D3844"; "C4DBDC" ]
+            [ "3D4D42"; "E6DABD" ]
+        ]
+        Type "Window"
+        WallWidth 1
+        Height1 0
+        Height2 2
+        LightAddition 0.892
+        OnlyInterior False
+        DynamicWidth False
+        MergeNeighbors False
+        IsConnector False
+    }
+    BoxCollider {
+        center [ 0.0000; 1.0000; 0.0000 ]
+        size [ 1.0000; 2.0000; 0.2600 ]
+    }
+}

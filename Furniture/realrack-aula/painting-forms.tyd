@@ -1,0 +1,65 @@
+Furniture
+{
+    Name "RealRackAulaPaintingForms"
+    Thumbnail "painting-forms.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "painting-forms.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintOakIvory"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaArtFace"
+            File "painting-forms-art.obj"
+            Position [ 0.0000; 1.2900; 0.1790 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaPaintingFormsArt"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Wandbild Formen"
+        ButtonDescription "Gerahmter Kunstdruck für Empfang oder Galerie."
+        Cost 440
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Kunst"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Holz"
+        ColorPrimaryDefault "B18153"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Fläche"
+        ColorSecondaryDefault "E2DAC6"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "764A36"; "D5C7B5" ]
+            [ "CCAE82"; "CEDADE" ]
+            [ "986A49"; "C4DBDC" ]
+            [ "B6986B"; "E6DABD" ]
+        ]
+        Environment 1.025
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 2
+        OnXEdge True
+        YOffset 1.2900
+        Height1 0.7800
+        Height2 1.79
+        BuildBoundary [ [ -0.998; 0.072 ] [ 0.998; 0.072 ] [ 0.998; 0.190 ] [ -0.998; 0.190 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+    }
+    BoxCollider {
+        center [ 0.0000; 1.2900; 0.1310 ]
+        size [ 1.9700; 1.0200; 0.1180 ]
+    }
+}

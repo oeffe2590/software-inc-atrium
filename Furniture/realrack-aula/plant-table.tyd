@@ -1,0 +1,52 @@
+Furniture
+{
+    Name "RealRackAulaPlantTable"
+    Thumbnail "plant-table.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "plant-table.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintIvorySteel"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Thekenpflanze"
+        ButtonDescription "Kleine Pflanze für freie Tisch- und Thekenflächen."
+        Cost 55
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Pflanzen"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Gefäß"
+        ColorPrimaryDefault "E2DAC6"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Fuß"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "D5C7B5"; "B88B56" ]
+            [ "CEDADE"; "677985" ]
+            [ "C4DBDC"; "77B9B8" ]
+            [ "E6DABD"; "AD9D7A" ]
+        ]
+        Environment 1.025
+        IsSnapping True
+        SnapsTo [ "OnTable" ]
+        SurfaceSnapRadius 0.1158
+        ValidOutdoors False
+        BlocksFloor False
+        Height1 0
+        Height2 0.3
+        BuildBoundary [ [ -0.1033; -0.0920 ] [ 0.1283; -0.0920 ] [ 0.1283; 0.1105 ] [ -0.1033; 0.1105 ] ]
+        NavBoundary [ ]
+        MeshBoundary [ ]
+    }
+    BoxCollider {
+        center [ 0.0125; 0.1258; 0.0093 ]
+        size [ 0.2315; 0.2815; 0.2025 ]
+    }
+}

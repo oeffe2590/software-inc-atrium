@@ -1,0 +1,40 @@
+Furniture
+{
+    Name "RealRackAulaReceptionChair"
+    Base "Office Chair"
+    Thumbnail "reception-chair.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "reception-chair.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Empfangsstuhl"
+        ButtonDescription "Kompakter drehbarer Stuhl für die Leitstelle und Schreibtische."
+        Cost 335
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Empfang"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Beschläge"
+        ColorTertiaryDefault "9EA39F"
+        AltStyles [
+            [ "272C31"; "B88B56"; "E7C994" ]
+            [ "ECE9DF"; "677985"; "363D47" ]
+            [ "1D3844"; "77B9B8"; "D6EFEB" ]
+            [ "3D4D42"; "AD9D7A"; "EEE5D2" ]
+        ]
+    }
+}

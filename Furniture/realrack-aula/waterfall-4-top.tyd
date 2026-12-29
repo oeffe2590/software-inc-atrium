@@ -1,0 +1,67 @@
+Furniture
+{
+    Name "RealRackAulaWaterfall4Top"
+    Thumbnail "waterfall-4-top.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "waterfall-4-top.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaWaterSheet"
+            File "cascade-4.obj"
+            Position [ 0.0000; 1.0000; 0.2630 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaCascade4"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Wasserwand Auslass 4 m"
+        ButtonDescription "Oberer Auslass der Wasserwand. Bündig über Becken oder Mittelstück setzen."
+        Cost 1460
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Wasserwände"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Beschläge"
+        ColorTertiaryDefault "9EA39F"
+        AltStyles [
+            [ "272C31"; "B88B56"; "E7C994" ]
+            [ "ECE9DF"; "677985"; "363D47" ]
+            [ "1D3844"; "77B9B8"; "D6EFEB" ]
+            [ "3D4D42"; "AD9D7A"; "EEE5D2" ]
+        ]
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 4
+        OnXEdge True
+        YOffset 1.0000
+        Height1 0.0000
+        Height2 2
+        BuildBoundary [ [ -1.998; 0.111 ] [ 1.998; 0.111 ] [ 1.998; 0.465 ] [ -1.998; 0.465 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+        AtriumValid True
+    }
+    BoxCollider {
+        center [ 0.0000; 1.0000; 0.2880 ]
+        size [ 4.0000; 2.0000; 0.3240 ]
+    }
+}

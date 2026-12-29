@@ -1,0 +1,39 @@
+Furniture
+{
+    Name "RealRackAulaElevator2XlShaft"
+    Base "Bigger Elevator Shaft"
+    Thumbnail "elevator-2-xl-shaft.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "elevator-2-xl-shaft.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteel"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Aufzugsschacht XL 2 × 2 m"
+        ButtonDescription "Geschlossenes Zwischenstück für den Aufzug XL 2 × 2 m."
+        Cost 1230
+        Category [ "Construction"; "Atrium" ]
+        FunctionCategory "Atrium Schächte"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "272C31"; "B88B56" ]
+            [ "ECE9DF"; "677985" ]
+            [ "1D3844"; "77B9B8" ]
+            [ "3D4D42"; "AD9D7A" ]
+        ]
+        ElevatorDisplay [ ]
+    }
+}

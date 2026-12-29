@@ -1,0 +1,42 @@
+Furniture
+{
+    Name "RealRackAulaAtriumPartition2"
+    Thumbnail "atrium-partition-2.png"
+    Models [
+        {
+            ComponentName "Glazing"
+            File "atrium-partition-2-glass.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "Glass"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Freiglas 2 m"
+        ButtonDescription "Freistehende Glaswand für innen. Mit Freiglas im Bodenraster kombinieren. Keine Raumgrenze."
+        Cost 770
+        Category [ "Construction"; "Atrium" ]
+        FunctionCategory "Atrium Fenster"
+        ColorPrimaryEnabled False
+        ColorSecondaryEnabled False
+        ColorTertiaryEnabled False
+        AltStyles [ ]
+        ValidOutdoors False
+        OnXEdge True
+        OnYEdge False
+        Height1 0
+        Height2 2
+        BuildBoundary [ [ -0.9980; -0.4980 ] [ 0.9980; -0.4980 ] [ 0.9980; 0.4980 ] [ -0.9980; 0.4980 ] ]
+        NavBoundary [ [ -0.9980; -0.0250 ] [ 0.9980; -0.0250 ] [ 0.9980; 0.0250 ] [ -0.9980; 0.0250 ] ]
+        MeshBoundary [ ]
+        AtriumValid True
+        BlocksFloor True
+    }
+    BoxCollider {
+        center [ 0.0000; 1.0000; 0.0000 ]
+        size [ 1.9960; 2.0000; 0.0180 ]
+    }
+}

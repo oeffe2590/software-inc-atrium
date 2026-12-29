@@ -1,0 +1,67 @@
+Furniture
+{
+    Name "RealRackAulaWaterfallNiche2Top"
+    Thumbnail "waterfall-niche-2-top.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "waterfall-niche-2-top.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaWaterSheet"
+            File "cascade-niche-2.obj"
+            Position [ 0.0000; 1.0000; 0.2630 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaCascadeNiche2"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Wasserwand Nische Auslass 2 m"
+        ButtonDescription "Für 2 Rasterfelder zwischen zwei Wänden. Außenbreite 1,80 m. Oberer Auslass der Wasserwand. Bündig über Becken oder Mittelstück setzen."
+        Cost 730
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Wasserwände"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Beschläge"
+        ColorTertiaryDefault "9EA39F"
+        AltStyles [
+            [ "272C31"; "B88B56"; "E7C994" ]
+            [ "ECE9DF"; "677985"; "363D47" ]
+            [ "1D3844"; "77B9B8"; "D6EFEB" ]
+            [ "3D4D42"; "AD9D7A"; "EEE5D2" ]
+        ]
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 1.8
+        OnXEdge True
+        YOffset 1.0000
+        Height1 0.0000
+        Height2 2
+        BuildBoundary [ [ -0.898; 0.111 ] [ 0.898; 0.111 ] [ 0.898; 0.465 ] [ -0.898; 0.465 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+        AtriumValid True
+    }
+    BoxCollider {
+        center [ 0.0000; 1.0000; 0.2880 ]
+        size [ 1.8000; 2.0000; 0.3240 ]
+    }
+}

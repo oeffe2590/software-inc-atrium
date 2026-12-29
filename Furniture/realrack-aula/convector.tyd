@@ -1,0 +1,68 @@
+Furniture
+{
+    Name "RealRackAulaConvector"
+    Base "Radiator"
+    Thumbnail "convector.png"
+    Transforms [
+        { Name "AulaClimatePort"; Position [ 0; 0.43; 0.34 ]; Rotation [ 0; 0; 0 ]; Scale [ 1; 1; 1 ] }
+    ]
+    Models [
+        {
+            ComponentName "Body"
+            File "convector.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteIvorySteel"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Unterfenster-Konvektor"
+        ButtonDescription "Regelt die Raumtemperatur über das Temperatursystem des Spiels."
+        Cost 720
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Klima"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Fläche"
+        ColorSecondaryDefault "E2DAC6"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Profile"
+        ColorTertiaryDefault "6E797C"
+        AltStyles [
+            [ "272C31"; "D5C7B5"; "B88B56" ]
+            [ "ECE9DF"; "CEDADE"; "677985" ]
+            [ "1D3844"; "C4DBDC"; "77B9B8" ]
+            [ "3D4D42"; "E6DABD"; "AD9D7A" ]
+        ]
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 2
+        OnXEdge True
+        YOffset 0.3050
+        Height1 0.0750
+        Height2 0.53
+        BuildBoundary [ [ -0.998; 0.083 ] [ 0.998; 0.083 ] [ 0.998; 0.490 ] [ -0.998; 0.490 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+        TemperatureController True
+        TemperatureOutput False
+        TemperatureModifyUsage True
+        TempControlType "Heating"
+        HeatCoolArea 95
+        EqualizeTemperature True
+        Wattage 620
+        TempAccessPoint "AulaClimatePort"
+    }
+    BoxCollider {
+        center [ 0.0000; 0.3050; 0.2863 ]
+        size [ 2.0300; 0.4600; 0.4065 ]
+    }
+}

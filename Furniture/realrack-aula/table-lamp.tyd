@@ -1,0 +1,70 @@
+Furniture
+{
+    Name "RealRackAulaTableLamp"
+    Thumbnail "table-lamp.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "table-lamp.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelTeal"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Thekenleuchte"
+        ButtonDescription "Gedimmtes Licht für die Arbeitsfläche am Empfang."
+        Cost 115
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Licht"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Akzent"
+        ColorTertiaryDefault "276567"
+        AltStyles [
+            [ "272C31"; "B88B56"; "943F36" ]
+            [ "ECE9DF"; "677985"; "536C87" ]
+            [ "1D3844"; "77B9B8"; "278787" ]
+            [ "3D4D42"; "AD9D7A"; "809868" ]
+        ]
+        IsSnapping True
+        SnapsTo [ "OnTable" ]
+        SurfaceSnapRadius 0.1260
+        ValidOutdoors False
+        BlocksFloor False
+        Height1 0
+        Height2 0.33
+        BuildBoundary [ [ -0.1260; -0.1260 ] [ 0.1260; -0.1260 ] [ 0.1260; 0.1260 ] [ -0.1260; 0.1260 ] ]
+        NavBoundary [ ]
+        MeshBoundary [ ]
+        Wattage 5
+        Lighting 0.12
+    }
+    BoxCollider {
+        center [ 0.0000; 0.1645; 0.0000 ]
+        size [ 0.2520; 0.3590; 0.2520 ]
+    }
+    Transforms [
+        { Name "Emitter"; Position [ 0; 0.246; 0 ]; Rotation [ 90; 0; 0 ] }
+    ]
+    PipLight {
+        TransformParent "Emitter"
+        type Spot
+        angle 100
+        range 1.65
+        intensity 0.32
+        color FFF1D8FF
+    }
+    LampScript {
+        Lights [ Emitter ]
+        EnableShadows False
+    }
+}

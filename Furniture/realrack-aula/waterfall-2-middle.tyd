@@ -1,0 +1,65 @@
+Furniture
+{
+    Name "RealRackAulaWaterfall2Middle"
+    Thumbnail "waterfall-2-middle.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "waterfall-2-middle.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteel"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaWaterSheet"
+            File "cascade-2.obj"
+            Position [ 0.0000; 1.0000; 0.2630 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaCascade2"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Wasserwand Mittelstück 2 m"
+        ButtonDescription "Im Luftraum zwischen Becken und Auslass derselben Breite setzen."
+        Cost 730
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Wasserwände"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "272C31"; "B88B56" ]
+            [ "ECE9DF"; "677985" ]
+            [ "1D3844"; "77B9B8" ]
+            [ "3D4D42"; "AD9D7A" ]
+        ]
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 2
+        OnXEdge True
+        YOffset 1.0000
+        Height1 0.0000
+        Height2 2
+        BuildBoundary [ [ -0.998; 0.111 ] [ 0.998; 0.111 ] [ 0.998; 0.356 ] [ -0.998; 0.356 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+        AtriumValid True
+    }
+    BoxCollider {
+        center [ 0.0000; 1.0000; 0.2335 ]
+        size [ 2.0000; 2.0000; 0.2150 ]
+    }
+}

@@ -1,0 +1,120 @@
+RoomSegment
+{
+    Name "RealRackAulaSecurityGate"
+    Base "Double glass door"
+    Thumbnail "security-gate.png"
+    Transforms [
+        { Name "AulaPivot1"; Position [ -0.928; 0; 0 ]; Rotation [ 0; 90; 0 ]; Scale [ 1; 1; 1 ] }
+        { Name "AulaPivot2"; Position [ 0.928; 0; 0 ]; Rotation [ 0; 90; 0 ]; Scale [ 1; 1; 1 ] }
+    ]
+    Models [
+        {
+            ComponentName "Body"
+            File "security-gate.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "Leaf1"
+            File "security-gate-leaf-1.obj"
+            TransformParent "AulaPivot1"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "LeafGlass1"
+            File "security-gate-glass-1.obj"
+            TransformParent "AulaPivot1"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "Glass"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "Leaf2"
+            File "security-gate-leaf-2.obj"
+            TransformParent "AulaPivot2"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "LeafGlass2"
+            File "security-gate-glass-2.obj"
+            TransformParent "AulaPivot2"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "Glass"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    RoomSegment {
+        LocalizedName "Atrium - Glas-Zugangsschleuse"
+        ButtonDescription "Zweiflügelige Glasschiebetür mit Kontraststreifen. Sie verwendet die Zutrittsregeln des Spiels."
+        Cost 1270
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Beschläge"
+        ColorTertiaryDefault "9EA39F"
+        AltStyles [
+            [ "272C31"; "B88B56"; "E7C994" ]
+            [ "ECE9DF"; "677985"; "363D47" ]
+            [ "1D3844"; "77B9B8"; "D6EFEB" ]
+            [ "3D4D42"; "AD9D7A"; "EEE5D2" ]
+        ]
+        Type "Door"
+        WallWidth 2
+        Height1 0
+        Height2 2
+        IsConnector True
+        DynamicWidth False
+    }
+    BoxCollider {
+        center [ 0.0000; 1.0000; 0.0000 ]
+        size [ 2.0000; 2.0000; 0.2700 ]
+    }
+    DoorScript {
+        TransformParent "DoorHinge"
+        RemoveComponent True
+    }
+    DoorScript {
+        TransformParent "DoorHinge (1)"
+        RemoveComponent True
+    }
+    DoorScript {
+        TransformParent "AulaPivot1"
+        Speed 2.8
+        Owner self
+        IsSegment True
+        Scale True
+        waitTime 0.55
+    }
+    DoorScript {
+        TransformParent "AulaPivot2"
+        Speed 2.8
+        Owner self
+        IsSegment True
+        Scale True
+        waitTime 0.55
+    }
+}

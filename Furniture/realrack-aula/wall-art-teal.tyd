@@ -1,0 +1,57 @@
+Furniture
+{
+    Name "RealRackAulaWallArtTeal"
+    Thumbnail "wall-art-teal.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "wall-art-teal.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteIvoryTeal"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Wandkunst Lagune"
+        ButtonDescription "Gerahmtes Relief für Galerien und das Foyer."
+        Cost 295
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Kunst"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Fläche"
+        ColorSecondaryDefault "E2DAC6"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Akzent"
+        ColorTertiaryDefault "276567"
+        AltStyles [
+            [ "272C31"; "D5C7B5"; "943F36" ]
+            [ "ECE9DF"; "CEDADE"; "536C87" ]
+            [ "1D3844"; "C4DBDC"; "278787" ]
+            [ "3D4D42"; "E6DABD"; "809868" ]
+        ]
+        Environment 1.025
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 2
+        OnXEdge True
+        YOffset 1.3500
+        Height1 0.9050
+        Height2 1.79
+        BuildBoundary [ [ -0.998; 0.083 ] [ 0.998; 0.083 ] [ 0.998; 0.193 ] [ -0.998; 0.193 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+    }
+    BoxCollider {
+        center [ 0.0000; 1.3500; 0.1380 ]
+        size [ 1.6700; 0.8900; 0.1100 ]
+    }
+}

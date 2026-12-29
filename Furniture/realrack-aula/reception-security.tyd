@@ -1,0 +1,105 @@
+Furniture
+{
+    Name "RealRackAulaReceptionSecurity"
+    Base "Surveillance Desk"
+    Thumbnail "reception-security.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "reception-security.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteOakIvory"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaMonitor1"
+            File "monitor-display.obj"
+            Position [ -0.3100; 1.2000; -0.5840 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaFinish"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaMonitor2"
+            File "monitor-display.obj"
+            Position [ 0.3100; 1.2000; -0.5840 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaFinish"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaMonitor3"
+            File "monitor-display.obj"
+            Position [ -0.3100; 1.4900; -0.5840 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaFinish"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaMonitor4"
+            File "monitor-display.obj"
+            Position [ 0.3100; 1.4900; -0.5840 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaFinish"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    SnapPoints [
+        { ComponentName "AulaSurface0"; Name "OnTable"; Position [ -0.8150; 0.9800; -0.4930 ]; Rotation [ 0; 0; 0 ]; CheckValid False; Surface [ [ -0.1550; -0.2430 ] [ 0.1550; -0.2430 ] [ 0.1550; 0.2430 ] [ -0.1550; 0.2430 ] ] }
+        { ComponentName "AulaSurface1"; Name "OnTable"; Position [ 0.8150; 0.9800; -0.4930 ]; Rotation [ 0; 0; 0 ]; CheckValid False; Surface [ [ -0.1550; -0.2430 ] [ 0.1550; -0.2430 ] [ 0.1550; 0.2430 ] [ -0.1550; 0.2430 ] ] }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Empfang Sicherheitsplatz"
+        ButtonDescription "Passender Thekenplatz für den Wachdienst. Überwacht bis zu vier Kameras."
+        Cost 4820
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Sicherheit"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Lamellen"
+        ColorSecondaryDefault "B18153"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Platte"
+        ColorTertiaryDefault "E2DAC6"
+        AltStyles [
+            [ "272C31"; "764A36"; "D5C7B5" ]
+            [ "ECE9DF"; "CCAE82"; "CEDADE" ]
+            [ "1D3844"; "986A49"; "C4DBDC" ]
+            [ "3D4D42"; "B6986B"; "E6DABD" ]
+        ]
+        ValidOutdoors False
+        OnXEdge True
+        OnYEdge True
+        Height1 0
+        Height2 1.64
+        BuildBoundary [ [ -0.9980; -0.9980 ] [ 0.9980; -0.9980 ] [ 0.9980; 0.9980 ] [ -0.9980; 0.9980 ] ]
+        NavBoundary [ [ -0.998; -1.000 ] [ 0.998; -1.000 ] [ 0.998; -0.205 ] [ -0.998; -0.205 ] ]
+        MeshBoundary [ ]
+        Type "SurveillanceDesk"
+    }
+    BoxCollider {
+        center [ 0.0000; 0.8150; -0.0610 ]
+        size [ 1.9960; 1.6600; 1.9080 ]
+    }
+    InteractionPoints [
+        { Name "Use"; Position [ 0; 0; 0.64 ]; Rotation [ 0; 180; 0 ]; Animation "SitStill"; MainAction True; MinimumNeeded 1 }
+        { Name "Repair"; Position [ 0; 0; 0.67 ]; Rotation [ 0; 180; 0 ]; Animation "Repair"; MainAction False; MinimumNeeded 1 }
+    ]
+    SurveillanceDesk {
+        Furn self
+        Monitors [ AulaMonitor1; AulaMonitor2; AulaMonitor3; AulaMonitor4 ]
+    }
+}

@@ -1,0 +1,53 @@
+Furniture
+{
+    Name "RealRackAulaSofaCorner"
+    Base "Couch"
+    Thumbnail "sofa-corner.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "sofa-corner.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteTeal"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Loungesofa Ecke"
+        ButtonDescription "Bündiges Eckmodul mit seitlicher Lehne und offenem Anschluss."
+        Cost 395
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Lounge"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Gestell"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Polster"
+        ColorSecondaryDefault "276567"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "272C31"; "943F36" ]
+            [ "ECE9DF"; "536C87" ]
+            [ "1D3844"; "278787" ]
+            [ "3D4D42"; "809868" ]
+        ]
+        ValidOutdoors False
+        OnXEdge False
+        OnYEdge False
+        Height1 0
+        Height2 0.85
+        BuildBoundary [ [ -0.4980; -0.4980 ] [ 0.4980; -0.4980 ] [ 0.4980; 0.4980 ] [ -0.4980; 0.4980 ] ]
+        NavBoundary [ [ -0.498; -0.498 ] [ 0.498; -0.498 ] [ 0.498; 0.355 ] [ -0.498; 0.355 ] ]
+        MeshBoundary [ ]
+    }
+    BoxCollider {
+        center [ 0.0000; 0.4210; 0.0000 ]
+        size [ 0.9960; 0.8720; 0.9960 ]
+    }
+    InteractionPoints [
+        { Name "Use"; Position [ 0.07; 0; 0.45 ]; Rotation [ 0; 0; 0 ]; Animation "SitStill"; MainAction True; MinimumNeeded 1 }
+    ]
+}

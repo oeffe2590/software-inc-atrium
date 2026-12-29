@@ -1,0 +1,54 @@
+Furniture
+{
+    Name "RealRackAulaFloorSign0"
+    Thumbnail "floor-sign-0.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "floor-sign-0.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteIvory"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Etagenzeichen 0 (EG)"
+        ButtonDescription "Wandschild für das Treppenhaus und den Aufzugsvorraum."
+        Cost 65
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Wegweiser"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Fläche"
+        ColorSecondaryDefault "E2DAC6"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "272C31"; "D5C7B5" ]
+            [ "ECE9DF"; "CEDADE" ]
+            [ "1D3844"; "C4DBDC" ]
+            [ "3D4D42"; "E6DABD" ]
+        ]
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 1
+        OnXEdge False
+        YOffset 1.4350
+        Height1 1.2200
+        Height2 1.65
+        BuildBoundary [ [ -0.498; 0.087 ] [ 0.498; 0.087 ] [ 0.498; 0.175 ] [ -0.498; 0.175 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+    }
+    BoxCollider {
+        center [ 0.0000; 1.4350; 0.1310 ]
+        size [ 0.4200; 0.4300; 0.0880 ]
+    }
+}

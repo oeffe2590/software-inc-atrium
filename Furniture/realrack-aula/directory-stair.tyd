@@ -1,0 +1,64 @@
+Furniture
+{
+    Name "RealRackAulaDirectoryStair"
+    Thumbnail "directory-stair.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "directory-stair.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteel"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "AulaSignFace"
+            File "directory-stair-face.obj"
+            Position [ 0.0000; 1.6200; 0.1670 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaDirectoryStairFace"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Wandschild Treppenhaus"
+        ButtonDescription "Wegweiser zum Kombinieren mit den Etagenzeichen."
+        Cost 110
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Wegweiser"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "272C31"; "B88B56" ]
+            [ "ECE9DF"; "677985" ]
+            [ "1D3844"; "77B9B8" ]
+            [ "3D4D42"; "AD9D7A" ]
+        ]
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 1
+        OnXEdge False
+        YOffset 1.6200
+        Height1 1.4800
+        Height2 1.75
+        BuildBoundary [ [ -0.498; 0.099 ] [ 0.498; 0.099 ] [ 0.498; 0.183 ] [ -0.498; 0.183 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+    }
+    BoxCollider {
+        center [ 0.0000; 1.6200; 0.1408 ]
+        size [ 1.0200; 0.2800; 0.0845 ]
+    }
+}

@@ -1,0 +1,61 @@
+RoomSegment
+{
+    Name "RealRackAulaSecuritySidelight1"
+    Base "Large window"
+    Thumbnail "security-sidelight-1.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "security-sidelight-1.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "Glazing"
+            File "security-sidelight-1-glass.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "Glass"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    RoomSegment {
+        LocalizedName "Atrium - Schleusenfenster 1 m"
+        ButtonDescription "Festes Sicherheitsglas für die Innenwand neben dem Schnelllauftor. Kein Durchgang."
+        Cost 385
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Beschläge"
+        ColorTertiaryDefault "9EA39F"
+        AltStyles [
+            [ "272C31"; "B88B56"; "E7C994" ]
+            [ "ECE9DF"; "677985"; "363D47" ]
+            [ "1D3844"; "77B9B8"; "D6EFEB" ]
+            [ "3D4D42"; "AD9D7A"; "EEE5D2" ]
+        ]
+        Type "Window"
+        WallWidth 1
+        Height1 0
+        Height2 2
+        LightAddition 0.920
+        OnlyInterior True
+        DynamicWidth False
+        MergeNeighbors False
+        IsConnector False
+    }
+    BoxCollider {
+        center [ 0.0000; 1.0000; 0.0000 ]
+        size [ 1.0000; 2.0000; 0.2600 ]
+    }
+}

@@ -1,0 +1,85 @@
+RoomSegment
+{
+    Name "RealRackAulaStairwellDoor"
+    Base "Standard door"
+    Thumbnail "stairwell-door.png"
+    Transforms [
+        { Name "AulaPivot1"; Position [ -0.428; 0; 0 ]; Rotation [ 0; 90; 0 ]; Scale [ 1; 1; 1 ] }
+    ]
+    Models [
+        {
+            ComponentName "Body"
+            File "stairwell-door.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "Leaf1"
+            File "stairwell-door-leaf-1.obj"
+            TransformParent "AulaPivot1"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteelSilver"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "LeafGlass1"
+            File "stairwell-door-glass-1.obj"
+            TransformParent "AulaPivot1"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "Glass"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    RoomSegment {
+        LocalizedName "Atrium - Treppenhaustür"
+        ButtonDescription "Begehbare Tür aus dunklem Stahl mit verglastem Sichtfeld."
+        Cost 860
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Profile"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Beschläge"
+        ColorTertiaryDefault "9EA39F"
+        AltStyles [
+            [ "272C31"; "B88B56"; "E7C994" ]
+            [ "ECE9DF"; "677985"; "363D47" ]
+            [ "1D3844"; "77B9B8"; "D6EFEB" ]
+            [ "3D4D42"; "AD9D7A"; "EEE5D2" ]
+        ]
+        Type "Door"
+        WallWidth 1
+        Height1 0
+        Height2 2
+        IsConnector True
+        DynamicWidth False
+    }
+    BoxCollider {
+        center [ 0.0000; 1.0000; 0.0000 ]
+        size [ 1.0000; 2.0000; 0.2700 ]
+    }
+    DoorScript {
+        TransformParent "DoorHinge"
+        RemoveComponent True
+    }
+    DoorScript {
+        TransformParent "AulaPivot1"
+        Speed 2.8
+        Owner self
+        IsSegment True
+        Scale True
+        waitTime 0.55
+    }
+}

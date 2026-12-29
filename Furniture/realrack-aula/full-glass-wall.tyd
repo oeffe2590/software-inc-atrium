@@ -1,0 +1,62 @@
+RoomSegment
+{
+    Name "RealRackAulaFullGlassWall"
+    Base "Large window"
+    Thumbnail "full-glass-wall.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "full-glass-wall.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSteel"
+            Tag "Highlight"
+            Shadows True
+        }
+        {
+            ComponentName "Glazing"
+            File "full-glass-wall-glass.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "Glass"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    RoomSegment {
+        LocalizedName "Atrium - Vollglaswand – variable Breite"
+        ButtonDescription "An einer Innen- oder Außenwand aufziehen. Raumhohes Glas ohne Pfosten, mit zwei schmalen Profilen."
+        Cost 475
+        ColorPrimaryEnabled True
+        PrimaryColorName "Deckenprofil"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Bodenprofil"
+        ColorSecondaryDefault "6E797C"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "272C31"; "B88B56" ]
+            [ "ECE9DF"; "677985" ]
+            [ "1D3844"; "77B9B8" ]
+            [ "3D4D42"; "AD9D7A" ]
+        ]
+        Type "Window"
+        WallWidth 1
+        Height1 0
+        Height2 2
+        LightAddition 0.980
+        OnlyInterior False
+        IsTransparent True
+        IsConnector False
+        DynamicWidth True
+        MaxDynamicWidth -1
+        MergeNeighbors True
+        ScalableObjectsEdgeToEdge [ "Body"; "Glazing" ]
+    }
+    BoxCollider {
+        center [ 0.0000; 1.0000; 0.0000 ]
+        size [ 1.0000; 2.0000; 0.2400 ]
+    }
+}

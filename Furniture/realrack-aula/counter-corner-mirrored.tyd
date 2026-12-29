@@ -1,0 +1,54 @@
+Furniture
+{
+    Name "RealRackAulaCounterCornerMirrored"
+    Thumbnail "counter-corner-mirrored.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "counter-corner-mirrored.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteOakIvory"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Empfangstheke Ecke links"
+        ButtonDescription "Gehrung mit umlaufender Kundenkante und Ablage."
+        Cost 260
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Empfang"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Lamellen"
+        ColorSecondaryDefault "B18153"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Platte"
+        ColorTertiaryDefault "E2DAC6"
+        AltStyles [
+            [ "272C31"; "764A36"; "D5C7B5" ]
+            [ "ECE9DF"; "CCAE82"; "CEDADE" ]
+            [ "1D3844"; "986A49"; "C4DBDC" ]
+            [ "3D4D42"; "B6986B"; "E6DABD" ]
+        ]
+        ValidOutdoors False
+        OnXEdge False
+        OnYEdge False
+        Height1 0
+        Height2 1.14
+        BuildBoundary [ [ -0.4980; -0.4980 ] [ 0.4980; -0.4980 ] [ 0.4980; 0.4980 ] [ -0.4980; 0.4980 ] ]
+        NavBoundary [ [ -0.4980; -0.4980 ] [ 0.4980; -0.4980 ] [ 0.4980; 0.4980 ] [ -0.4980; 0.4980 ] ]
+        MeshBoundary [ ]
+    }
+    BoxCollider {
+        center [ 0.0000; 0.5700; 0.0000 ]
+        size [ 0.9960; 1.1700; 0.9960 ]
+    }
+    SnapPoints [
+        { ComponentName "AulaSurface0"; Name "OnTable"; Position [ 0.0050; 0.9800; -0.0050 ]; Rotation [ 0; 0; 0 ]; CheckValid False; Surface [ [ -0.2450; -0.2450 ] [ 0.2450; -0.2450 ] [ 0.2450; 0.2450 ] [ -0.2450; 0.2450 ] ] }
+    ]
+}

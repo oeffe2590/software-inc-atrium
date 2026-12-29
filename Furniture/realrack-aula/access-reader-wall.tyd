@@ -1,0 +1,56 @@
+Furniture
+{
+    Name "RealRackAulaAccessReaderWall"
+    Thumbnail "access-reader-wall.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "access-reader-wall.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintGraphiteSilverLight"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Zutrittsleser Wand"
+        ButtonDescription "Leser für Karte, Smartphone und Fingerabdruck. Ergänzt die Schleusentüren optisch."
+        Cost 285
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Sicherheit"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Rahmen"
+        ColorPrimaryDefault "3B4346"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Beschläge"
+        ColorSecondaryDefault "9EA39F"
+        ColorTertiaryEnabled True
+        TertiaryColorName "Lichtleiste"
+        ColorTertiaryDefault "FDF0C5"
+        AltStyles [
+            [ "272C31"; "E7C994"; "FFE2AB" ]
+            [ "ECE9DF"; "363D47"; "E7F5FF" ]
+            [ "1D3844"; "D6EFEB"; "ABFFF7" ]
+            [ "3D4D42"; "EEE5D2"; "FFF2CB" ]
+        ]
+        WallFurn True
+        WallFurnHide False
+        ValidOutdoors False
+        BlocksFloor False
+        CustomHeight False
+        WallWidth 1
+        OnXEdge False
+        YOffset 1.1600
+        Height1 0.9720
+        Height2 1.35
+        BuildBoundary [ [ -0.498; 0.063 ] [ 0.498; 0.063 ] [ 0.498; 0.285 ] [ -0.498; 0.285 ] ]
+        NavBoundary [  ]
+        MeshBoundary [ ]
+    }
+    BoxCollider {
+        center [ 0.0000; 1.1600; 0.1738 ]
+        size [ 0.3060; 0.3760; 0.2225 ]
+    }
+}

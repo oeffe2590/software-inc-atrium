@@ -1,0 +1,233 @@
+Materials
+{
+    RealRackAulaFinish
+    {
+        Type Unity
+        Textures { _MainTex "aula-finishes.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.24; _Metallic 0.08 }
+    }
+    RealRackAulaTintGraphiteOakIvory {
+        Type Standard
+        Texture "tint-graphite-oak-ivory.png"
+        ExtraMap "mask-graphite-oak-ivory.png"
+    }
+    RealRackAulaTintOakIvoryLight {
+        Type Standard
+        Texture "tint-oak-ivory-light.png"
+        ExtraMap "mask-oak-ivory-light.png"
+    }
+    RealRackAulaTintGraphiteSteelSilver {
+        Type Standard
+        Texture "tint-graphite-steel-silver.png"
+        ExtraMap "mask-graphite-steel-silver.png"
+    }
+    RealRackAulaTintGraphiteSilverLight {
+        Type Standard
+        Texture "tint-graphite-silver-light.png"
+        ExtraMap "mask-graphite-silver-light.png"
+    }
+    RealRackAulaTintGraphiteSteel {
+        Type Standard
+        Texture "tint-graphite-steel.png"
+        ExtraMap "mask-graphite-steel.png"
+    }
+    RealRackAulaTintGraphiteOakSteel {
+        Type Standard
+        Texture "tint-graphite-oak-steel.png"
+        ExtraMap "mask-graphite-oak-steel.png"
+    }
+    RealRackAulaTintGraphiteSteelLight {
+        Type Standard
+        Texture "tint-graphite-steel-light.png"
+        ExtraMap "mask-graphite-steel-light.png"
+    }
+    RealRackAulaTintIvorySteel {
+        Type Standard
+        Texture "tint-ivory-steel.png"
+        ExtraMap "mask-ivory-steel.png"
+    }
+    RealRackAulaTintGraphiteSteelTeal {
+        Type Standard
+        Texture "tint-graphite-steel-teal.png"
+        ExtraMap "mask-graphite-steel-teal.png"
+    }
+    RealRackAulaTintGraphiteTeal {
+        Type Standard
+        Texture "tint-graphite-teal.png"
+        ExtraMap "mask-graphite-teal.png"
+    }
+    RealRackAulaTintGraphiteOak {
+        Type Standard
+        Texture "tint-graphite-oak.png"
+        ExtraMap "mask-graphite-oak.png"
+    }
+    RealRackAulaTintGraphiteSteelOak {
+        Type Standard
+        Texture "tint-graphite-steel-oak.png"
+        ExtraMap "mask-graphite-steel-oak.png"
+    }
+    RealRackAulaTintOakIvory {
+        Type Standard
+        Texture "tint-oak-ivory.png"
+        ExtraMap "mask-oak-ivory.png"
+    }
+    RealRackAulaTintGraphiteIvorySteel {
+        Type Standard
+        Texture "tint-graphite-ivory-steel.png"
+        ExtraMap "mask-graphite-ivory-steel.png"
+    }
+    RealRackAulaTintOakIvorySteel {
+        Type Standard
+        Texture "tint-oak-ivory-steel.png"
+        ExtraMap "mask-oak-ivory-steel.png"
+    }
+    RealRackAulaTintGraphiteIvoryTeal {
+        Type Standard
+        Texture "tint-graphite-ivory-teal.png"
+        ExtraMap "mask-graphite-ivory-teal.png"
+    }
+    RealRackAulaTintGraphiteOakLight {
+        Type Standard
+        Texture "tint-graphite-oak-light.png"
+        ExtraMap "mask-graphite-oak-light.png"
+    }
+    RealRackAulaPaintingWaveArt {
+        Type Unity
+        Textures { _MainTex "painting-wave-art.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaPaintingLandArt {
+        Type Unity
+        Textures { _MainTex "painting-land-art.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaPaintingFormsArt {
+        Type Unity
+        Textures { _MainTex "painting-forms-art.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaTintCoralSteel {
+        Type Standard
+        Texture "tint-coral-steel.png"
+        ExtraMap "mask-coral-steel.png"
+    }
+    RealRackAulaDirectoryBuildingFace {
+        Type Unity
+        Textures { _MainTex "directory-building-face.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaDirectoryLobbyFace {
+        Type Unity
+        Textures { _MainTex "directory-lobby-face.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaDirectoryBasementFace {
+        Type Unity
+        Textures { _MainTex "directory-basement-face.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaDirectoryGalleryFace {
+        Type Unity
+        Textures { _MainTex "directory-gallery-face.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaDirectoryStairFace {
+        Type Unity
+        Textures { _MainTex "directory-stair-face.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaDirectoryLiftFace {
+        Type Unity
+        Textures { _MainTex "directory-lift-face.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaDirectoryExitFace {
+        Type Unity
+        Textures { _MainTex "directory-exit-face.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaDirectorySecurityFace {
+        Type Unity
+        Textures { _MainTex "directory-security-face.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaDirectoryReceptionFace {
+        Type Unity
+        Textures { _MainTex "directory-reception-face.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaDirectoryStaffFace {
+        Type Unity
+        Textures { _MainTex "directory-staff-face.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaDirectoryVisitorsFace {
+        Type Unity
+        Textures { _MainTex "directory-visitors-face.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaTintGraphiteLight {
+        Type Standard
+        Texture "tint-graphite-light.png"
+        ExtraMap "mask-graphite-light.png"
+    }
+    RealRackAulaTintGraphiteTealLight {
+        Type Standard
+        Texture "tint-graphite-teal-light.png"
+        ExtraMap "mask-graphite-teal-light.png"
+    }
+    RealRackAulaTintGraphiteIvory {
+        Type Standard
+        Texture "tint-graphite-ivory.png"
+        ExtraMap "mask-graphite-ivory.png"
+    }
+    RealRackAulaTintOakSteel {
+        Type Standard
+        Texture "tint-oak-steel.png"
+        ExtraMap "mask-oak-steel.png"
+    }
+    RealRackAulaTintGraphiteLightBlack {
+        Type Standard
+        Texture "tint-graphite-light-black.png"
+        ExtraMap "mask-graphite-light-black.png"
+    }
+    RealRackAulaCascade2 {
+        Type Unity
+        Textures { _MainTex "cascade-2.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaCascade4 {
+        Type Unity
+        Textures { _MainTex "cascade-4.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaCascadeNiche2 {
+        Type Unity
+        Textures { _MainTex "cascade-niche-2.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+    RealRackAulaCascadeNiche4 {
+        Type Unity
+        Textures { _MainTex "cascade-niche-4.png" }
+        Colors { _Color FFFFFFFF }
+        Floats { _Glossiness 0.10; _Metallic 0 }
+    }
+}

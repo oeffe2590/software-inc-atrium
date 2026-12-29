@@ -1,0 +1,50 @@
+Furniture
+{
+    Name "RealRackAulaSculptureArch"
+    Thumbnail "sculpture-arch.png"
+    Models [
+        {
+            ComponentName "Body"
+            File "sculpture-arch.obj"
+            Position [ 0.0000; 0.0000; 0.0000 ]
+            Rotation [ 0; 0; 0 ]
+            Scale [ 1.0000; 1.0000; 1.0000 ]
+            Material "RealRackAulaTintOakIvory"
+            Tag "Highlight"
+            Shadows True
+        }
+    ]
+    Furniture {
+        LocalizedName "Atrium - Skulptur Bogen"
+        ButtonDescription "Runder Bogen aus Eiche auf einem steinernen Sockel."
+        Cost 640
+        Category [ "Atrium" ]
+        FunctionCategory "Atrium Kunst"
+        ColorPrimaryEnabled True
+        PrimaryColorName "Holz"
+        ColorPrimaryDefault "B18153"
+        ColorSecondaryEnabled True
+        SecondaryColorName "Fläche"
+        ColorSecondaryDefault "E2DAC6"
+        ColorTertiaryEnabled False
+        AltStyles [
+            [ "764A36"; "D5C7B5" ]
+            [ "CCAE82"; "CEDADE" ]
+            [ "986A49"; "C4DBDC" ]
+            [ "B6986B"; "E6DABD" ]
+        ]
+        Environment 1.025
+        ValidOutdoors False
+        OnXEdge False
+        OnYEdge False
+        Height1 0
+        Height2 1.14
+        BuildBoundary [ [ -0.4980; -0.4980 ] [ 0.4980; -0.4980 ] [ 0.4980; 0.4980 ] [ -0.4980; 0.4980 ] ]
+        NavBoundary [ [ -0.4450; -0.3950 ] [ 0.4450; -0.3950 ] [ 0.4450; 0.3950 ] [ -0.4450; 0.3950 ] ]
+        MeshBoundary [ ]
+    }
+    BoxCollider {
+        center [ 0.0000; 0.5550; 0.0000 ]
+        size [ 0.8900; 1.1399; 0.7900 ]
+    }
+}

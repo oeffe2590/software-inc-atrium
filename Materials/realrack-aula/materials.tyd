@@ -1,0 +1,99 @@
+RealRackAulaTerrazzo
+{
+    Category Floor
+    Base "aula-terrazzo-base.png"
+    Bump "aula-terrazzo-bump.png"
+    Extra "aula-terrazzo-extra.png"
+    SecondaryColorEnabled False
+    FloorType "Concrete"
+}
+
+RealRackAulaGraphitfliesen
+{
+    Category Floor
+    Base "aula-graphite-base.png"
+    Bump "aula-graphite-bump.png"
+    Extra "aula-graphite-extra.png"
+    SecondaryColorEnabled False
+    FloorType "Concrete"
+}
+
+RealRackAulaEichenlamellen
+{
+    Category Interior
+    Base "aula-oak-base.png"
+    Bump "aula-oak-bump.png"
+    Extra "aula-oak-extra.png"
+    SecondaryColorEnabled False
+    Skirting False
+}
+
+RealRackAulaMineralputz
+{
+    Category Interior
+    Base "aula-mineral-base.png"
+    Bump "aula-mineral-bump.png"
+    Extra "aula-mineral-extra.png"
+    SecondaryColorEnabled False
+    Skirting False
+}
+
+RealRackAulaKalkstein
+{
+    Category Floor
+    Base "aula-limestone-base.png"
+    Bump "aula-limestone-bump.png"
+    Extra "aula-limestone-extra.png"
+    SecondaryColorEnabled False
+    FloorType "Concrete"
+}
+
+RealRackAulaRaeuchereiche
+{
+    Category Floor
+    Base "aula-smoked-oak-base.png"
+    Bump "aula-smoked-oak-bump.png"
+    Extra "aula-smoked-oak-extra.png"
+    SecondaryColorEnabled False
+    FloorType "Concrete"
+}
+
+RealRackAulaMikrozement
+{
+    Category Floor
+    Base "aula-microcement-base.png"
+    Bump "aula-microcement-bump.png"
+    Extra "aula-microcement-extra.png"
+    SecondaryColorEnabled False
+    FloorType "Concrete"
+}
+
+RealRackAulaAkustikfilz
+{
+    Category Interior
+    Base "aula-felt-base.png"
+    Bump "aula-felt-bump.png"
+    Extra "aula-felt-extra.png"
+    SecondaryColorEnabled False
+    Skirting False
+}
+
+RealRackAulaSteinpaneele
+{
+    Category Interior
+    Base "aula-warm-panels-base.png"
+    Bump "aula-warm-panels-bump.png"
+    Extra "aula-warm-panels-extra.png"
+    SecondaryColorEnabled False
+    Skirting False
+}
+
+RealRackAulaGlasboden
+{
+    Category Floor
+    Base "aula-glass-base.png"
+    Bump "aula-glass-bump.png"
+    Extra "aula-glass-extra.png"
+    SecondaryColorEnabled False
+    FloorType "Concrete"
+}
