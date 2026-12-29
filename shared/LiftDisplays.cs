@@ -25,8 +25,8 @@ namespace RealRack.Motion
             {
                 if (door == null)
                     continue;
-                door.FOwner = lift;
-                door.IsSegment = false;
+                if (door.FOwner != lift) door.FOwner = lift;
+                if (door.IsSegment) door.IsSegment = false;
             }
             if (!displays.ContainsKey(lift))
                 displays.Add(lift, new LiftDisplay(lift));

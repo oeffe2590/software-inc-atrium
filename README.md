@@ -79,9 +79,13 @@ python3 -m venv .venv
 .venv/bin/python build.py --game "/Pfad/zu/Software Inc"
 ```
 
-Der Build erzeugt die Objekte und Oberflächen in einem temporären Verzeichnis neu, vergleicht sie bytegenau mit den Projektdateien, prüft Modellgrenzen, Layout, Farben und Katalog, kompiliert die DLL und prüft die OBJ-Dateien mit dem Spielimporter. Nach erfolgreicher Ausführung liegt das Paket unter `dist/Atrium-Testpaket.zip`. Alternativ lässt sich der Spielpfad über `SOFTWARE_INC_PATH` übergeben.
+Der Build erzeugt die Objekte und Oberflächen in einem temporären Verzeichnis neu, vergleicht sie bytegenau mit den Projektdateien, prüft Modellgrenzen, Layout, Farben und Katalog, kompiliert die DLL und prüft die OBJ-Dateien mit dem Spielimporter. Der Laufzeittest prüft die Zuordnung der Wasserwände, Aufzüge und Türen sowie das Verhalten der Wasseranimation bei gleichbleibendem Texturversatz und nach dem Wiederaufbau eines Renderers. Nach erfolgreicher Ausführung liegt das Paket unter `dist/Atrium-Testpaket.zip`. Alternativ lässt sich der Spielpfad über `SOFTWARE_INC_PATH` übergeben.
 
 Für Geometrie- und Materialänderungen verwende `python3 generate.py --output /Pfad/zum/leeren/Ziel` und übernimm anschließend die geprüften Dateien aus der Ausgabe. `checks/catalog-ids.txt` hält die Objektkennungen für kompatible Spielstände fest.
+
+## Laufzeit
+
+Atrium nutzt die registrierten Möbel und Wandsegmente des Spiels für die regelmäßige Suche nach neuen Wasserwänden, Aufzügen und Türen. Die Suche läuft alle 2,5 Sekunden. Sichtbare Wasserwände teilen dieselbe Animationsphase und schreiben den Texturversatz erst bei einer Änderung. Bleibt die Unity-Animationszeit stehen, entfallen wiederholte Renderer-Schreibzugriffe. Neu sichtbare oder platzierte Elemente greifen ihre jeweils aktuelle Phase auf.
 
 ## Prüfstand
 

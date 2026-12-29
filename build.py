@@ -36,7 +36,11 @@ def check_assets(work):
 
 def compile_mod(game, work):
     env = dict(os.environ, SOFTWARE_INC_PATH=str(game), PACK=str(ROOT / PACK), CHECKS=str(CHECKS))
-    tests = {"CatalogTest": "Passed ", "ObjCheck": f"{len(list((ROOT / PACK).glob('*.obj')))} files,"}
+    tests = {
+        "CatalogTest": "Passed ",
+        "AtriumRuntimeTest": "Passed ",
+        "ObjCheck": f"{len(list((ROOT / PACK).glob('*.obj')))} files,",
+    }
     for name in (ASSEMBLY, *tests):
         sources = SOURCES if name == ASSEMBLY else [CHECKS / (name + ".cs"), *SOURCES]
         result = subprocess.run([sys.executable, "-B", ROOT / "tools/compile.py", name, *sources],

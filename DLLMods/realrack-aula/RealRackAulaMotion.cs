@@ -19,8 +19,8 @@ namespace RealRack.Aula
     public sealed class AulaRuntime : ModBehaviour
     {
         private readonly RealRack.Motion.LiftDisplays displays = new RealRack.Motion.LiftDisplays();
-        private readonly Dictionary<WallSnap, WaterSheet> waterfalls = new Dictionary<WallSnap, WaterSheet>();
-        private readonly List<WallSnap> staleWaterfalls = new List<WallSnap>();
+        private readonly Dictionary<Furniture, WaterSheet> waterfalls = new Dictionary<Furniture, WaterSheet>();
+        private readonly List<Furniture> staleWaterfalls = new List<Furniture>();
         private readonly RealRack.Catalog.BuildCatalog atriumCatalog = new RealRack.Catalog.BuildCatalog("Atrium ");
         // Existing RealRack installations use this assembly for their catalog shortcuts.
         private readonly RealRack.Catalog.BuildCatalog rackCatalog = new RealRack.Catalog.BuildCatalog("RealRack ");
@@ -68,7 +68,7 @@ namespace RealRack.Aula
                 BuildButton[] buttons = null;
                 atriumCatalog.Refresh(ref buttons);
                 rackCatalog.Refresh(ref buttons);
-                RefreshObjects();
+                RefreshObjects(game.sRoomManager);
             }
 
             if (now >= nextDisplayRefresh)
@@ -80,46 +80,55 @@ namespace RealRack.Aula
                 displays.RefreshDisplays();
             }
 
-            float time = Time.time;
-            float offset = Mathf.Repeat(time * 0.205f, 0.5f);
-            foreach (WaterSheet sheet in waterfalls.Values)
-                sheet.Flow(offset);
+            if (waterfalls.Count != 0)
+            {
+                float offset = Mathf.Repeat(Time.time * 0.205f, 0.5f);
+                foreach (WaterSheet sheet in waterfalls.Values)
+                    sheet.Flow(offset);
+            }
         }
 
-        private void RefreshObjects()
+        private void RefreshObjects(RoomManager manager)
         {
             displays.BeginScan();
-            foreach (WallSnap wall in waterfalls.Keys)
-                if (wall == null) staleWaterfalls.Add(wall);
-            foreach (WallSnap wall in staleWaterfalls) waterfalls.Remove(wall);
+            foreach (var entry in waterfalls)
+                if (entry.Key == null || !entry.Value.IsAlive) staleWaterfalls.Add(entry.Key);
+            foreach (Furniture item in staleWaterfalls) waterfalls.Remove(item);
             staleWaterfalls.Clear();
 
-            foreach (WallSnap wallSnap in Object.FindObjectsOfType<WallSnap>())
-            {
-                string name = wallSnap.name;
-                if (name.StartsWith("RealRackAulaWaterfall", System.StringComparison.Ordinal))
+            if (manager == null)
+                return;
+
+            // These are the game's registries of placed furniture and wall segments.
+            // Reuse them without allocating a Unity scene-wide search result.
+            if (manager.AllFurniture != null)
+                foreach (Furniture item in manager.AllFurniture.GetUnderlyingList())
                 {
-                    if (!waterfalls.ContainsKey(wallSnap))
-                    {
-                        Transform face = wallSnap.transform.Find("AulaWaterSheet");
-                        Renderer renderer = face == null ? null : face.GetComponent<Renderer>();
-                        if (renderer != null)
-                            waterfalls.Add(wallSnap, new WaterSheet(renderer));
-                    }
-                    continue;
+                    if (item == null)
+                        continue;
+                    AtriumFurnitureKind kind = AtriumAssets.ClassifyFurniture(item.name);
+                    if (kind == AtriumFurnitureKind.Other || !item.gameObject.activeInHierarchy)
+                        continue;
+                    if (kind == AtriumFurnitureKind.Waterfall)
+                        TrackWaterfall(item);
+                    else
+                        displays.RefreshLift(item);
                 }
 
-                if (name.StartsWith("RealRackAulaElevator1", System.StringComparison.Ordinal) ||
-                    name.StartsWith("RealRackAulaElevator2", System.StringComparison.Ordinal))
-                {
-                    displays.RefreshLift(wallSnap as Furniture);
-                }
-                else if (name.StartsWith("RealRackAulaSecurityGate", System.StringComparison.Ordinal) ||
-                    name.StartsWith("RealRackAulaStairwellDoor", System.StringComparison.Ordinal))
-                {
-                    RestoreDoorOwners(wallSnap as RoomSegment);
-                }
-            }
+            if (manager.RoomSegments != null)
+                foreach (RoomSegment segment in manager.RoomSegments)
+                    if (segment != null && AtriumAssets.IsAtriumDoor(segment.name) && segment.gameObject.activeInHierarchy)
+                        RestoreDoorOwners(segment);
+        }
+
+        private void TrackWaterfall(Furniture item)
+        {
+            if (waterfalls.ContainsKey(item))
+                return;
+            Transform face = item.transform.Find("AulaWaterSheet");
+            Renderer renderer = face == null ? null : face.GetComponent<Renderer>();
+            if (renderer != null)
+                waterfalls.Add(item, new WaterSheet(renderer));
         }
 
         private static void RestoreDoorOwners(RoomSegment segment)
@@ -130,8 +139,8 @@ namespace RealRack.Aula
             {
                 if (door == null)
                     continue;
-                door.Owner = segment;
-                door.IsSegment = true;
+                if (door.Owner != segment) door.Owner = segment;
+                if (!door.IsSegment) door.IsSegment = true;
             }
         }
 
@@ -144,6 +153,7 @@ namespace RealRack.Aula
             foreach (WaterSheet sheet in waterfalls.Values)
                 sheet.Reset();
             waterfalls.Clear();
+            staleWaterfalls.Clear();
         }
 
         // Keep the room's floor mesh and navigation intact. Only replace its base material.
@@ -168,14 +178,17 @@ namespace RealRack.Aula
                             room.Destroyed || room.MakeBlack())
                             continue;
                         Renderer floor = room.FloorMesh.GetComponent<Renderer>();
-                        if (floor == null || floor.sharedMaterial == null)
+                        if (floor == null)
+                            continue;
+                        Material baseMaterial = floor.sharedMaterial;
+                        if (baseMaterial == null)
                             continue;
                         if (glass == null && !CreateMaterial())
                             break;
                         current.Add(floor);
-                        if (floor.sharedMaterial != glass)
+                        if (baseMaterial != glass)
                         {
-                            originals[floor] = floor.sharedMaterial;
+                            originals[floor] = baseMaterial;
                             SetBase(floor, glass);
                         }
                     }
@@ -280,7 +293,9 @@ namespace RealRack.Aula
             private static readonly int MainTextureTransform = Shader.PropertyToID("_MainTex_ST");
             private readonly MaterialPropertyBlock block = new MaterialPropertyBlock();
             private readonly Renderer renderer;
-            private bool changed;
+            private WaterPhase phase;
+
+            internal bool IsAlive { get { return renderer != null; } }
 
             internal WaterSheet(Renderer renderer)
             {
@@ -289,21 +304,21 @@ namespace RealRack.Aula
 
             internal void Flow(float offset)
             {
-                if (renderer == null || !renderer.isVisible)
+                if (renderer == null || !renderer.isVisible || !phase.Advance(offset))
                     return;
                 renderer.GetPropertyBlock(block);
                 block.SetVector(MainTextureTransform, new Vector4(1f, 0.5f, 0f, offset));
                 renderer.SetPropertyBlock(block);
-                changed = true;
             }
 
             internal void Reset()
             {
-                if (renderer == null || !changed)
+                if (renderer == null || !phase.HasApplied)
                     return;
                 renderer.GetPropertyBlock(block);
                 block.SetVector(MainTextureTransform, new Vector4(1f, 1f, 0f, 0f));
                 renderer.SetPropertyBlock(block);
+                phase.Reset();
             }
         }
     }
